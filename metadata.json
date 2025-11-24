@@ -1,0 +1,5 @@
+{
+  "name": "ClearView AI",
+  "description": "An intelligent tool to remove watermarks from images and generate clean, watermark-free videos using Google Gemini AI.",
+  "requestFramePermissions": []
+}
